@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StayEase Hotel Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🏨 StayEase Hotel</h1>
+        <p>Find your perfect stay with comfort and luxury</p>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+
+        <h2>Choose Your Perfect Room</h2>
+        <p class="subtitle">Select a room and plan your comfortable stay.</p>
+
+        <!-- Room Cards -->
+        <section class="rooms">
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800"
+                    alt="Standard Room">
+
+                <div class="room-info">
+                    <h3>Standard Room</h3>
+                    <p>Comfortable room with modern facilities.</p>
+                    <h4>₹2,000 / Night</h4>
+
+                    <button onclick="selectRoom('Standard Room', 2000)">
+                        Select Room
+                    </button>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800"
+                    alt="Deluxe Room">
+
+                <div class="room-info">
+                    <h3>Deluxe Room</h3>
+                    <p>Spacious room with premium facilities.</p>
+                    <h4>₹3,500 / Night</h4>
+
+                    <button onclick="selectRoom('Deluxe Room', 3500)">
+                        Select Room
+                    </button>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800"
+                    alt="Luxury Suite">
+
+                <div class="room-info">
+                    <h3>Luxury Suite</h3>
+                    <p>Luxury experience with elegant interiors.</p>
+                    <h4>₹5,000 / Night</h4>
+
+                    <button onclick="selectRoom('Luxury Suite', 5000)">
+                        Select Room
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Booking Form -->
+        <section class="booking">
+
+            <h2>Book Your Stay</h2>
+
+            <form id="bookingForm">
+
+                <label>Selected Room</label>
+                <input type="text" id="roomName"
+                    placeholder="Please select a room" readonly required>
+
+                <label>Check-in Date</label>
+                <input type="date" id="checkin" required>
+
+                <label>Check-out Date</label>
+                <input type="date" id="checkout" required>
+
+                <label>Number of Guests</label>
+                <input type="number" id="guests"
+                    min="1" max="10" value="1" required>
+
+                <button type="button" onclick="calculateCost()">
+                    Calculate Price
+                </button>
+
+            </form>
+
+            <!-- Price Details -->
+            <div class="price-box">
+
+                <h3>Booking Summary</h3>
+
+                <p>Room: <span id="summaryRoom">Not Selected</span></p>
+
+                <p>Price per Night:
+                    <span id="roomPrice">₹0</span>
+                </p>
+
+                <p>Total Nights:
+                    <span id="nights">0</span>
+                </p>
+
+                <p>Guests:
+                    <span id="guestCount">1</span>
+                </p>
+
+                <h2>Estimated Cost:
+                    <span id="totalCost">₹0</span>
+                </h2>
+
+                <button type="button" class="confirm-btn"
+                    onclick="confirmBooking()">
+                    Confirm Booking
+                </button>
+
+                <p id="message"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StayEase Hotel | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

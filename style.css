@@ -1,0 +1,220 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #123456, #2675a5);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Main Section */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+main > h2 {
+    text-align: center;
+    color: #123456;
+    font-size: 30px;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 12px 0 30px;
+    color: #666;
+}
+
+/* Room Cards */
+
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.room-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+}
+
+.room-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 20px;
+}
+
+.room-info h3 {
+    color: #123456;
+    margin-bottom: 10px;
+}
+
+.room-info p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.room-info h4 {
+    color: #16834a;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+
+button {
+    background: #176b9b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+}
+
+button:hover {
+    background: #104b70;
+}
+
+/* Booking Section */
+
+.booking {
+    background: white;
+    padding: 30px;
+    margin-top: 45px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.booking h2 {
+    text-align: center;
+    color: #123456;
+    margin-bottom: 25px;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 15px;
+}
+
+form button {
+    margin-top: 10px;
+}
+
+/* Price Summary */
+
+.price-box {
+    background: #eef5fa;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.price-box h3 {
+    margin-bottom: 18px;
+    color: #123456;
+}
+
+.price-box p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.price-box h2 {
+    margin-top: 20px;
+    color: #16834a;
+}
+
+.confirm-btn {
+    background: #16834a;
+    margin-top: 10px;
+}
+
+.confirm-btn:hover {
+    background: #106536;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Footer */
+
+footer {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 850px) {
+    .rooms {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .rooms {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .booking {
+        padding: 20px;
+    }
+}
